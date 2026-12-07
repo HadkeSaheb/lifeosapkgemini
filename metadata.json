@@ -1,0 +1,10 @@
+{
+  "name": "Life-OS",
+  "description": "A personal life archive Android app for tracking daily logs, habits, planning, wealth, memories, goals, rulebook, vault, and notes.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

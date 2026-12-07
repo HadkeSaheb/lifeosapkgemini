@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Life-OS</string>
+    <string name="archive_subtitle">Personal Life Archive</string>
+    <string name="greeting_prefix">Hey,</string>
+    <string name="greeting_name">Atharva.</string>
+    <string name="lock_title">Archive</string>
+    <string name="lock_title_accent">locked</string>
+    <string name="pin_heading">Enter PIN</string>
+    <string name="pin_subtitle">Personal archive passcode</string>
+    <string name="camera_permission_rationale">Allow camera access to preview the biometric lock frame, or tap below to unlock with PIN.</string>
+    <string name="notification_channel_name">Life-OS Reminders</string>
+    <string name="notification_channel_desc">Scheduled daily briefings, hydration breaks, and reflection alerts.</string>
+</resources>
